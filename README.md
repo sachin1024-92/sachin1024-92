@@ -1,20 +1,19 @@
-# Sachin Majhee
+# Hi there 👋
 
-**Ph.D. Scholar @ IIITDM Jabalpur · Electrical & Electronics Engineer (M.E. High Voltage)**
+**Ph.D. Scholar · Electrical & Electronics Engineer**
 
-I work on **AI accelerator architectures, hardware security, and neuromorphic hardware** in my Ph.D., and ship **privacy-first Android utilities**, Flutter apps, and open engineering tools alongside it.
+I work on **AI accelerator architectures, hardware security, and neuromorphic hardware**, and ship **privacy-first Android utilities**, Flutter apps, and open engineering tools alongside it.
 
 ![Profile Views](https://komarev.com/ghpvc/?username=sachin1024-92&color=brightgreen&style=flat-square)
 [![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?logo=githubsponsors&style=flat-square)](https://github.com/sponsors/sachin1024-92)
 
 ---
 
-## Current Focus (late November 2026)
+## Current Focus
 
-- Ph.D. coursework & labs at IIITDM Jabalpur (ECE): Cadence lab end-sem **20 Nov**; theory end-sem week **23–30 Nov**
 - Research: AI accelerators · hardware security · neuromorphic / low-power circuits
-- **FloatNote** — Play-ready floating notepad (standalone repo; package unchanged for Play)
-- **Utility apps** — Seeti, Bijli Guard, SafeShare ID, Ghar Clock (own repo)
+- **FloatNote** — Play-ready floating notepad
+- **Utility apps** — Seeti, Bijli Guard, SafeShare ID, Ghar Clock
 - **Lesster** suite policies + **ITI Exam Prep** live site
 - YouTube / Success Tips: [@successtips1350](https://www.youtube.com/@successtips1350)
 
@@ -22,20 +21,11 @@ I work on **AI accelerator architectures, hardware security, and neuromorphic ha
 
 ## About
 
-Electrical & Electronics Engineer (B.E. + M.E.) and Ph.D. Scholar. I pair hardware/VLSI depth with shipping small, offline-capable mobile products — most keep data on-device and stay under a tight APK budget.
+Electrical & Electronics Engineer and Ph.D. Scholar. I pair hardware/VLSI depth with shipping small, offline-capable mobile products — most keep data on-device and stay under a tight APK budget.
 
-- Ph.D. Scholar at IIITDM Jabalpur (admitted June 2026)
+- Research areas: AI accelerator architectures · hardware security · neuromorphic hardware
 - Android (Kotlin) + Flutter apps with Play / FOSS flavours, AdMob + Billing, CI-signed AABs
-- Open to VLSI / semiconductor roles and research collaborations (India, Taiwan, Singapore, Japan)
-
-## Education & Certifications
-
-- **Ph.D. Scholar** — IIITDM Jabalpur (admitted June 2026)  
-  Research: AI accelerator architectures / Hardware Security / Neuromorphic hardware (Supervisor: Dr. Pushpa Raikwal)
-- **M.E. High Voltage Engineering** — Jabalpur Engineering College (2024)
-- **B.E. Electrical & Electronics Engineering** — Takshshila Institute of Engineering and Technology (2020)
-- **VLSI Design Certification** — Maven Silicon, Bengaluru (2023)
-- **Advanced Workshop** — Metrology and Nano-Characterization Techniques, CeNSE/IISc Bangalore (26–29 Oct 2026)
+- Open to VLSI / semiconductor roles and research collaborations
 
 ## Skills & Tech Stack
 
@@ -49,12 +39,10 @@ Kotlin · Views / Compose + Material 3 · minSdk 26 / targetSdk 36 · `play` + `
 ## Featured Projects
 
 ### [FloatNote](https://github.com/sachin1024-92/vitacreate-ai) — floating notepad *(almost on Play)*
-Native Kotlin bubble that floats over every app and autosaves on every keystroke. Play + FOSS flavours, AdMob + supporter tips, CI AAB. Package `io.github.sachin102492.floatnote` unchanged.  
-**Please rename the GitHub repo `vitacreate-ai` → `floatnote` in Settings** (one click; content is already FloatNote).
+Native Kotlin bubble that floats over every app and autosaves on every keystroke. Play + FOSS flavours, AdMob + supporter tips, CI AAB.
 
 ### [Utility apps](https://github.com/sachin1024-92/content-automation-tools) — Seeti · Bijli Guard · SafeShare · Ghar Clock
-Four India-first Kotlin Compose apps (pressure-cooker whistle counter, electricity bill guard, ID masker, home servicing clock). CI builds APKs/AABs and emulator walks.  
-**Rename repo `content-automation-tools` → `utility-apps` in Settings.**
+Four India-first Kotlin Compose apps (pressure-cooker whistle counter, electricity bill guard, ID masker, home servicing clock). CI builds APKs/AABs and emulator walks.
 
 ### [Lesster Apps](https://github.com/sachin1024-92/lesster-apps)
 Privacy policies for seven more utilities (SahiPix, Scam Check, VaultMask, Gig Hisaab, Family Verify, Safe QR, Bunk Planner).  
@@ -81,7 +69,6 @@ Freelance Android / Flutter work · open source · Sponsors · Ph.D. / VLSI coll
 
 - **YouTube**: [@successtips1350](https://www.youtube.com/@successtips1350)
 - **ITI Exam Prep**: [itiexamprep.com](https://itiexamprep.com)
-- Instagram / LinkedIn: search **Sachin Majhee** (Jabalpur)
 
 ---
 
