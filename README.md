@@ -1,4 +1,4 @@
-# Hi there 👋
+# Hi, I'm Sachin 👋
 
 **Ph.D. Scholar · Electrical & Electronics Engineer**
 
