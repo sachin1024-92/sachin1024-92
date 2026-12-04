@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/sponsors/sachin1024-92">
-    <img src="assets/hero.png" alt="Sachin Majhee: silicon by day, free apps by night. Ph.D. scholar at IIITDM Jabalpur building free, privacy-first Android apps and free ITI exam prep." width="100%" />
+    <img src="assets/hero.png" alt="Sachin: silicon by day, free apps by night. Ph.D. scholar building free, privacy-first Android apps and free ITI exam prep." width="100%" />
   </a>
 </p>
 
@@ -75,7 +75,7 @@
 
 ## Hi, I'm Sachin 👋
 
-I'm an Electrical & Electronics engineer from Jabalpur and a Ph.D. scholar at IIITDM Jabalpur, where I work on **AI accelerator architectures, hardware security and neuromorphic hardware**. After the lab, I build small Android apps for everyday problems in Indian homes, and I run [itiexamprep.com](https://itiexamprep.com), a free bilingual exam-prep site for ITI students.
+I'm an Electrical & Electronics engineer and a Ph.D. scholar working on **AI accelerator architectures, hardware security and neuromorphic hardware**. After the lab, I build small Android apps for everyday problems in Indian homes, and I run [itiexamprep.com](https://itiexamprep.com), a free bilingual exam-prep site for ITI students.
 
 ```text
 everyday problem -> small offline app -> ship it free -> listen -> improve
@@ -86,7 +86,7 @@ everyday problem -> small offline app -> ship it free -> listen -> improve
 ## Now
 
 research<br>
-﹂**Ph.D. Scholar @ IIITDM Jabalpur** · ECE · since June 2026<br>
+﹂**Ph.D. Scholar** · ECE<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂AI accelerator architectures · hardware security · neuromorphic hardware<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂open lab: [side-channel and fault-injection models for AI accelerators](https://github.com/sachin1024-92/security-testing-app)<br>
 apps<br>
@@ -189,13 +189,7 @@ Prefer a one-off thank-you? The **One-time** tab on my Sponsors page takes any a
 Sponsors from $5 a month get early access to new scripts and templates.
 
 <details>
-<summary><b>Education, certifications and what I'm open to</b></summary>
-
-- **Ph.D. Scholar**, IIITDM Jabalpur (admitted June 2026). AI accelerator architectures, hardware security, neuromorphic hardware. Supervisor: Dr. Pushpa Raikwal
-- **M.E. High Voltage Engineering**, Jabalpur Engineering College (2024)
-- **B.E. Electrical & Electronics Engineering**, Takshshila Institute of Engineering and Technology (2020)
-- **VLSI Design Certification**, Maven Silicon, Bengaluru (2023)
-- **Advanced Workshop: Metrology and Nano-Characterization Techniques**, CeNSE, IISc Bangalore (26–29 Oct 2026)
+<summary><b>What I'm open to</b></summary>
 
 **Open to:** VLSI and semiconductor roles and research collaborations (India, Taiwan, Singapore, Japan) · freelance Android and Flutter work · open-source collaborations
 
